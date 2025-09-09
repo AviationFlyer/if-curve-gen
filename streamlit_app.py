@@ -6,7 +6,7 @@ st.write(
     "Notes: A project unaffiliated with Infinite Flight. Uses simple parabola equation with 5 layer set up in meters."
 )
 st.write(
-    "Instructions to use: Using a taxiway/roadway line, measure the length of your buidling that is parallel to the sloping direciton. Find peak height of building. Input those numbers, then follow instructions.")
+    "Instructions to use: Using a taxiway/roadway line, measure the length of your buidling that is parallel to the sloping direction. Find peak height of building. Input those numbers, then follow instructions.")
 
 length = round(st.number_input("Length of Side: "), 2)
 vertexheight = st.number_input("Peak Height: ")
