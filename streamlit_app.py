@@ -26,7 +26,8 @@ if length > 0 and vertexheight > 0:
     layer3length = round(vertexlength - math.sqrt((layer2height - vertexheight) / stretchfactor), 2)
     layer4length = round(vertexlength - math.sqrt((layer3height - vertexheight) / stretchfactor), 2)
     layer5length = round(vertexlength - math.sqrt((layer4height - vertexheight) / stretchfactor), 2)
-    
+
+    st.write('Each layer should be ' + str(layer1height) + '.')
     st.write('The first layer should go the full length of ' + str(length) + '.')
     st.write('The second layer should go in by ' + str(layer2length) + ' on both sides.')
     st.write('The third layer should go in by ' + str(layer3length) + ' on both sides.')
